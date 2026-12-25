@@ -1,0 +1,9 @@
+## 📌 Problem Statement (PS)
+
+SmartCart is a growing e-commerce platform with customer data containing 2,240 records and 22 attributes related to customer demographics, purchasing behaviour, website activity and feedback.
+
+However, the platform uses generic marketing and engagement strategies for all customers without understanding their individual behaviour patterns. This leads to inefficient marketing, missed opportunities to retain high-value customers and difficulty identifying customers who may be at risk of leaving.
+
+The objective of this project is to develop an **intelligent customer segmentation system using Unsupervised Machine Learning** to group customers based on their purchasing behaviour, engagement levels and loyalty indicators.
+
+The resulting customer segments can help SmartCart understand its customers better and support data-driven decisions for personalized marketing and customer retention.
